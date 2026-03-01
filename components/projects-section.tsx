@@ -11,7 +11,7 @@ const projects = [
       "Developed a machine learning model using Logistic Regression to classify breast tumors as malignant or benign. The project includes data preprocessing, feature analysis, model training, and performance evaluation using accuracy and confusion matrix.",
     impact: "Processed 568 reviews with 97% accuracy",
     tags: ["Python", "Logistic Regression", "Scikit-learn", "Pandas"],
-    category: "ML",
+    category: "Machine Learning",
     github: "https://github.com/Zouhair-Elhilaly/AI-project-Classification-breast-cancer",
     demo: null
   },
